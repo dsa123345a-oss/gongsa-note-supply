@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.4.0",
-  "notice": "신규급수 연동판 시험 배포 · 실제 관 외경과 받침 두께로 토피 계산 · 관 윗면 기준 경고테이프 30cm · 설계서 통합 PDF · 서명 확인 후 종료 시 자동 업데이트",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.4.0/gongsa-note-supply-setup.exe",
-  "sha256": "4b0be00f4c47a2d960f1c36dea590e6b470927f5dce97019ab2a86ff37402145",
-  "size": 64257586,
+  "latest_version": "0.4.1",
+  "notice": "PDF 메뉴를 신규급수 설계서 PDF로 통합했습니다. 내역서 단독 저장은 미리보기에서 이용하세요. 설계설명서는 3. 예정공정표로 끝나며 표 아래의 설계예산서 제목을 제거했습니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.4.1/gongsa-note-supply-setup.exe",
+  "sha256": "d2c4ec3ad92ee6453180f78a3a7240b7e8755df78122c7a7ec9e652d0fbd38c9",
+  "size": 64257435,
   "signing_key": "supply-01",
-  "signature": "80qSwYljrCxtSlToENPOtblKor9HKN+SxnYbKBdWno0iixi1qOyqeeimUJ2jrI2RswFjlNk2aXZ6AQCw7kUMCg=="
+  "signature": "ydTDldSkAldzagpBkOd9JJlSYy+1J2vg04CKX7+n14MaIQJnqoIdelFfmssyBRT7QGCqj0ROuoxAnZo2KF/eCA=="
 }
