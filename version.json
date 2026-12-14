@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.5.2",
-  "notice": "수량산출서에서 면적은 소수 첫째 자리, 체적·길이·톤은 둘째 자리까지 반올림해 엑셀과 내역서 수량을 맞췄습니다. 관매달기 등 개수가 소수로 나오면 실제 개수를 입력하세요. 새로 생성한 수량과 공사비가 달라질 수 있습니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.5.2/gongsa-note-supply-setup.exe",
-  "sha256": "ca363e09de9d6279213c6454c5c586fa5c5d76c2d9824c186761287ac6247d8c",
-  "size": 64445202,
+  "latest_version": "0.5.3",
+  "notice": "내역서의 월별 단가를 누르고 다산소프트의 YYYY-MM-main.estx 파일을 고르면 변경 내역을 자동으로 비교합니다. 백업 후 적용으로 이 PC의 기준 단가를 교체합니다. 현재 내역의 금액은 재계산을 선택할 때만 변경됩니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.5.3/gongsa-note-supply-setup.exe",
+  "sha256": "953172d018de4ecef9ceded47d36e749209f7eec1276a2bf779daa14281c2c6f",
+  "size": 64449978,
   "signing_key": "supply-01",
-  "signature": "qGPQukWL8zL41/jXaFtBpaAiK49mc5Bb0NroM1fQHI+kEKUxdPsy/XNsMwQfmvlW+Qtc6+fdFQSlbY/vm9SVCg=="
+  "signature": "P79zVx46Xg/lfcKGnuUkIIv0QQRDJLi01ZJk6fNHwjN2KHuq7Laj6HoUd8h6Mn1L5E6GdHmw5XRN49/RUW2uCA=="
 }
