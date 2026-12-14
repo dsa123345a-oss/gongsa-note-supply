@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.4.2",
-  "notice": "2026년 11월 기본 단가를 적용합니다. 기존 10월 기본 단가는 원본과 일치할 때 교체하며, 저장된 내역서 금액과 직접 편집한 DB는 유지합니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.4.2/gongsa-note-supply-setup.exe",
-  "sha256": "f9cb446398c373705160db41163f089cef21656bbd7b62aefabf5e7e3c67d731",
-  "size": 64286909,
+  "latest_version": "0.4.3",
+  "notice": "사용자명과 업무 관리실 연결을 추가했습니다. 선택해 연결하면 PC 승인 후 사용 현황, 저장한 수량산출서 엑셀, 관리자 대화를 공유합니다. 이름만 저장하면 로컬에서 사용할 수 있습니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.4.3/gongsa-note-supply-setup.exe",
+  "sha256": "41470b56247bb4a02e4c2b40cce6f1fa34bf63a50941bc9dd59c29265cc3ce2d",
+  "size": 64434660,
   "signing_key": "supply-01",
-  "signature": "QUo7HKp80xgheO2Zrqth0wvgtblPaSyglIMfCRx/8KUhuMeHRPuqOKFtOToDCEFp4y76IN2vApnU5DgwJ43WDA=="
+  "signature": "GlIBQ6mYQPubb2pzEXCO9gIxhY3B5lNFc3CQu9KyZWfzqJUDNIj7JoTGlyoZZTiEznCojQi7y1GxdMcbi5fzAA=="
 }
