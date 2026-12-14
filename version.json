@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.4.9",
-  "notice": "시작할 때 PC 승인을 한 번 확인합니다. 연결 지연이나 승인 상태 변경이 있어도 종료할 때까지 설계·저장·출력을 계속할 수 있습니다. 중지·삭제는 다음 실행부터 적용되며 관리실 전송과 채팅은 현재 승인이 필요합니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.4.9/gongsa-note-supply-setup.exe",
-  "sha256": "48bf876169d6c0e129d0156ed085a6158b254a53e7275515457da86d1ed6df66",
-  "size": 64441245,
+  "latest_version": "0.5.0",
+  "notice": "배관공을 자재대 순서로 정리하고 생성기 상단을 한 줄로 줄였습니다. 수량을 가져오면 추천 단가를 자동 연결합니다. 연결 결과를 꼭 확인하고 수정하세요. 원가계산서에 되돌리기를 추가하고 총공사비 산출근거와 금액에 출력 선택을 반영했습니다. 엑셀과 PDF 메뉴도 색으로 구분했습니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.5.0/gongsa-note-supply-setup.exe",
+  "sha256": "5c42c2416771c3cf3813a1251c6e0496a9d64613e46baff6cfdc0eb812bea3c8",
+  "size": 64442802,
   "signing_key": "supply-01",
-  "signature": "BjqDX+nniKxb8Z6KhgDdzGGZ/jGFtkdlWZVjwBYL+8bbuuMCQ0WBi9L8mFc2zvTlFWoPAUqk6yfdl8s1MVGOCw=="
+  "signature": "MPDPO/IIF6sOSaJKcOt44eHt4iyI6kHzYp4hCR9k+xNrz/fI//LaIrJbWBcZ9j5qSV5GLVm/CjfoLbIvMXbBAA=="
 }
