@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.5.0",
-  "notice": "배관공을 자재대 순서로 정리하고 생성기 상단을 한 줄로 줄였습니다. 수량을 가져오면 추천 단가를 자동 연결합니다. 연결 결과를 꼭 확인하고 수정하세요. 원가계산서에 되돌리기를 추가하고 총공사비 산출근거와 금액에 출력 선택을 반영했습니다. 엑셀과 PDF 메뉴도 색으로 구분했습니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.5.0/gongsa-note-supply-setup.exe",
-  "sha256": "5c42c2416771c3cf3813a1251c6e0496a9d64613e46baff6cfdc0eb812bea3c8",
-  "size": 64442802,
+  "latest_version": "0.5.1",
+  "notice": "갑지와 설계설명서 공종명을 정렬하고 포장공 등 수량이 없는 공종은 제외해 번호를 다시 매깁니다. 예정공정표에도 반영했습니다. 새들분기에는 수량산출서에 입력한 구경을 표시합니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.5.1/gongsa-note-supply-setup.exe",
+  "sha256": "e30afef9fd84550a7529f381a8ebbf14fb3b9e8eb99df7e43dfe4b2247619fb7",
+  "size": 64443787,
   "signing_key": "supply-01",
-  "signature": "MPDPO/IIF6sOSaJKcOt44eHt4iyI6kHzYp4hCR9k+xNrz/fI//LaIrJbWBcZ9j5qSV5GLVm/CjfoLbIvMXbBAA=="
+  "signature": "m9AXWUT0Q7IP+6ZoUP0K9U8IYPdogjQ/D9Hay+q184kLZKH/kNwEnYN5w0DyE36/SDzL+dum9yS0WM2DnvcOAA=="
 }
