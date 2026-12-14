@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.4.5",
-  "notice": "관리자 승인 안내를 정리했습니다. 업무 관리실에는 [연동판] 사용자명 · PC 구분번호로 표시해 기존 신규급수와 동명이인의 사용 기록을 구분합니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.4.5/gongsa-note-supply-setup.exe",
-  "sha256": "c813c26ef6ab5a089e41b5d2d939b71f2dfe0db7ee6f200ad1137f1ea0e5fb7c",
-  "size": 64439460,
+  "latest_version": "0.4.6",
+  "notice": "승인 대기 또는 중지 상태에서 이름을 고쳐도 PC가 중복 등록되지 않습니다. 기존 PC 번호와 승인 상태가 유지됩니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.4.6/gongsa-note-supply-setup.exe",
+  "sha256": "5ad43371e63554891083b7ba26a545dc37398dfcdcd76d6ca950380872f6fbb9",
+  "size": 64439757,
   "signing_key": "supply-01",
-  "signature": "9TbdQWUKJYPRTj/wBx5g9biiATkcbkpFMK9XfX/NLrPGblIZpkxy0VdJUsffrmQO6rhr9LGrtbIny479+uakDQ=="
+  "signature": "H0XoMj/gYrgjknF51R5DBWc9UG8XNc1NusWntEEgV/k10SgAupkUrQuw42Ett+d0AlJfqvTfvUFouRmL8OVACA=="
 }
