@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.4.6",
-  "notice": "승인 대기 또는 중지 상태에서 이름을 고쳐도 PC가 중복 등록되지 않습니다. 기존 PC 번호와 승인 상태가 유지됩니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.4.6/gongsa-note-supply-setup.exe",
-  "sha256": "5ad43371e63554891083b7ba26a545dc37398dfcdcd76d6ca950380872f6fbb9",
-  "size": 64439757,
+  "latest_version": "0.4.7",
+  "notice": "관리자가 PC를 삭제하면 자동으로 재신청하지 않습니다. 사용자명을 다시 입력하고 승인 신청을 눌러 주세요.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.4.7/gongsa-note-supply-setup.exe",
+  "sha256": "664ed8d8d83061b425cdb12671910cff72b5d67408d6b9fbc845b48e0fc36fcc",
+  "size": 64441004,
   "signing_key": "supply-01",
-  "signature": "H0XoMj/gYrgjknF51R5DBWc9UG8XNc1NusWntEEgV/k10SgAupkUrQuw42Ett+d0AlJfqvTfvUFouRmL8OVACA=="
+  "signature": "TyH0nfiXXx/fXrOCyPgdlfKOO/dFfwO1TjxHJBItrpnmwVPXnTNoANasvjGLHekQLeHWyONskCTHF3vYlzq4BA=="
 }
