@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.4.1",
-  "notice": "PDF 메뉴를 신규급수 설계서 PDF로 통합했습니다. 내역서 단독 저장은 미리보기에서 이용하세요. 설계설명서는 3. 예정공정표로 끝나며 표 아래의 설계예산서 제목을 제거했습니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.4.1/gongsa-note-supply-setup.exe",
-  "sha256": "d2c4ec3ad92ee6453180f78a3a7240b7e8755df78122c7a7ec9e652d0fbd38c9",
-  "size": 64257435,
+  "latest_version": "0.4.2",
+  "notice": "2026년 11월 기본 단가를 적용합니다. 기존 10월 기본 단가는 원본과 일치할 때 교체하며, 저장된 내역서 금액과 직접 편집한 DB는 유지합니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.4.2/gongsa-note-supply-setup.exe",
+  "sha256": "f9cb446398c373705160db41163f089cef21656bbd7b62aefabf5e7e3c67d731",
+  "size": 64286909,
   "signing_key": "supply-01",
-  "signature": "ydTDldSkAldzagpBkOd9JJlSYy+1J2vg04CKX7+n14MaIQJnqoIdelFfmssyBRT7QGCqj0ROuoxAnZo2KF/eCA=="
+  "signature": "QUo7HKp80xgheO2Zrqth0wvgtblPaSyglIMfCRx/8KUhuMeHRPuqOKFtOToDCEFp4y76IN2vApnU5DgwJ43WDA=="
 }
