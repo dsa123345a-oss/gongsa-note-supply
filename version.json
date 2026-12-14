@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.4.7",
-  "notice": "관리자가 PC를 삭제하면 자동으로 재신청하지 않습니다. 사용자명을 다시 입력하고 승인 신청을 눌러 주세요.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.4.7/gongsa-note-supply-setup.exe",
-  "sha256": "664ed8d8d83061b425cdb12671910cff72b5d67408d6b9fbc845b48e0fc36fcc",
-  "size": 64441004,
+  "latest_version": "0.4.8",
+  "notice": "시작 시 관리실 연결과 실제 승인 대기를 구분합니다. 창을 준비하는 동안 승인 상태를 조회하고 연결 오류가 나면 더 빨리 재시도합니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.4.8/gongsa-note-supply-setup.exe",
+  "sha256": "65278c06f766ed5252a0bcdf70db3088ee3a243ead5224d8a5e7aa6b3eccb99c",
+  "size": 64441910,
   "signing_key": "supply-01",
-  "signature": "TyH0nfiXXx/fXrOCyPgdlfKOO/dFfwO1TjxHJBItrpnmwVPXnTNoANasvjGLHekQLeHWyONskCTHF3vYlzq4BA=="
+  "signature": "5fxarpaG+s+3z9WW9BSFeyfn83n9WPnxtLneXvlD8URyr7xOxUwyUezuUlGsRfi5U4UBcCMCawk+rrRz1qz0Bw=="
 }
