@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.5.1",
-  "notice": "갑지와 설계설명서 공종명을 정렬하고 포장공 등 수량이 없는 공종은 제외해 번호를 다시 매깁니다. 예정공정표에도 반영했습니다. 새들분기에는 수량산출서에 입력한 구경을 표시합니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.5.1/gongsa-note-supply-setup.exe",
-  "sha256": "e30afef9fd84550a7529f381a8ebbf14fb3b9e8eb99df7e43dfe4b2247619fb7",
-  "size": 64443787,
+  "latest_version": "0.5.2",
+  "notice": "수량산출서에서 면적은 소수 첫째 자리, 체적·길이·톤은 둘째 자리까지 반올림해 엑셀과 내역서 수량을 맞췄습니다. 관매달기 등 개수가 소수로 나오면 실제 개수를 입력하세요. 새로 생성한 수량과 공사비가 달라질 수 있습니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.5.2/gongsa-note-supply-setup.exe",
+  "sha256": "ca363e09de9d6279213c6454c5c586fa5c5d76c2d9824c186761287ac6247d8c",
+  "size": 64445202,
   "signing_key": "supply-01",
-  "signature": "m9AXWUT0Q7IP+6ZoUP0K9U8IYPdogjQ/D9Hay+q184kLZKH/kNwEnYN5w0DyE36/SDzL+dum9yS0WM2DnvcOAA=="
+  "signature": "qGPQukWL8zL41/jXaFtBpaAiK49mc5Bb0NroM1fQHI+kEKUxdPsy/XNsMwQfmvlW+Qtc6+fdFQSlbY/vm9SVCg=="
 }
