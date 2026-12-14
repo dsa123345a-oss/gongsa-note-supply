@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.4.8",
-  "notice": "시작 시 관리실 연결과 실제 승인 대기를 구분합니다. 창을 준비하는 동안 승인 상태를 조회하고 연결 오류가 나면 더 빨리 재시도합니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.4.8/gongsa-note-supply-setup.exe",
-  "sha256": "65278c06f766ed5252a0bcdf70db3088ee3a243ead5224d8a5e7aa6b3eccb99c",
-  "size": 64441910,
+  "latest_version": "0.4.9",
+  "notice": "시작할 때 PC 승인을 한 번 확인합니다. 연결 지연이나 승인 상태 변경이 있어도 종료할 때까지 설계·저장·출력을 계속할 수 있습니다. 중지·삭제는 다음 실행부터 적용되며 관리실 전송과 채팅은 현재 승인이 필요합니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.4.9/gongsa-note-supply-setup.exe",
+  "sha256": "48bf876169d6c0e129d0156ed085a6158b254a53e7275515457da86d1ed6df66",
+  "size": 64441245,
   "signing_key": "supply-01",
-  "signature": "5fxarpaG+s+3z9WW9BSFeyfn83n9WPnxtLneXvlD8URyr7xOxUwyUezuUlGsRfi5U4UBcCMCawk+rrRz1qz0Bw=="
+  "signature": "BjqDX+nniKxb8Z6KhgDdzGGZ/jGFtkdlWZVjwBYL+8bbuuMCQ0WBi9L8mFc2zvTlFWoPAUqk6yfdl8s1MVGOCw=="
 }
