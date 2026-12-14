@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.4.4",
-  "notice": "관리자 승인제 적용. 이름을 입력하면 신규급수 업무 관리실에 이 PC의 승인을 요청합니다. 인터넷 연결과 승인이 필요합니다. 승인 후 사용 기록과 엑셀로 저장한 수량산출서를 전송합니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.4.4/gongsa-note-supply-setup.exe",
-  "sha256": "373527e91d94e12f299f30593f989fee0c3df0f83401bc424fae31bb007d9ac8",
-  "size": 64439127,
+  "latest_version": "0.4.5",
+  "notice": "관리자 승인 안내를 정리했습니다. 업무 관리실에는 [연동판] 사용자명 · PC 구분번호로 표시해 기존 신규급수와 동명이인의 사용 기록을 구분합니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.4.5/gongsa-note-supply-setup.exe",
+  "sha256": "c813c26ef6ab5a089e41b5d2d939b71f2dfe0db7ee6f200ad1137f1ea0e5fb7c",
+  "size": 64439460,
   "signing_key": "supply-01",
-  "signature": "FaZ7Bdr6bgNFCrFsPg7RkiY4a2l2i3y1Rj8DWCec3XTbIOKQhK97PkIOnu6awnWr2G03ZD/NI3IznfxvPdt3Ag=="
+  "signature": "9TbdQWUKJYPRTj/wBx5g9biiATkcbkpFMK9XfX/NLrPGblIZpkxy0VdJUsffrmQO6rhr9LGrtbIny479+uakDQ=="
 }
