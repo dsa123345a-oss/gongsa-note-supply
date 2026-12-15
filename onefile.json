@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.6.3",
-  "notice": "신규급수 수량산출서에서 보조기층 쇄석골재 규격을 #57, 25mm로 표시합니다. 같은 공구에 규격이 맞는 FRP 제수밸브보호통 자재가 있으면 설치 단가를 연결합니다. STS 밸브소켓 D32와 PE 이경소켓 D32×15 등의 단가도 자동으로 연결합니다. 기존 산출서의 40mm 규격은 그대로 유지합니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.3-onefile/gongsa-note-supply.exe",
-  "sha256": "27f2f866aff4977ae6ddfa816eb1c5f7ef84b668309291ba46c10f7e3652e497",
-  "size": 64704846,
+  "latest_version": "0.6.5",
+  "notice": "신규급수 연동판 전용 공사 파일(.gssupply)을 도입했습니다. 파일을 더블클릭하면 내역서가 열리고 Ctrl+S로 현재 파일을 저장합니다. 이전 .gongsalink와 .gongsa, EST 파일은 처음 저장할 때 원본을 보존하고 새 파일을 만듭니다. 일반 공사노트와 긴급보수의 파일 연결은 유지됩니다. 관리자 대화에서 이 PC의 대화 기록을 지울 수 있습니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.5-onefile/gongsa-note-supply.exe",
+  "sha256": "f209fcbb10cd4e900a3877b7bf047bce9f495b9b225dce48f35302e9007b9479",
+  "size": 64709282,
   "signing_key": "supply-01",
-  "signature": "I7F/FkN/8TdbdFk2BDJdaO38G7ImsbqsbgqLdmQEQHuGvEJlOl+keqoPN4mF+Eo+F6APvRbzq7xQ9El72HI3BQ=="
+  "signature": "bwjawJvFN0Xaxaa+in4zHRIQfLEnON1lca1bN/vx5gYv5jab3Gm/rBGu0yuJXvSRgKgmOR84iFoj6bj8LYMtCg=="
 }
