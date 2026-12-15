@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.5.5",
-  "notice": "수량 교체 후 저장할 파일을 다시 선택합니다. 원가계산서 출력 설정과 모래·보조기층 직접 입력을 유지합니다. 누락된 월별 단가 기준 전환, 음수 되메우기 검사, 엑셀·PDF 산출근거의 치수 표시를 개선했습니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.5.5/gongsa-note-supply-setup.exe",
-  "sha256": "d1e90ee66da943325509f32ef2435e15fc7f56b7daedc75e82eb3f0f158b5bd2",
-  "size": 64452318,
+  "latest_version": "0.5.6",
+  "notice": "신규급수 수량산출서에 업무용 디자인을 적용했습니다. 공사명과 위치를 상단 한 줄에 배치하고 표와 산출근거를 읽기 쉽게 정리했습니다. 테마는 화면 하단에서, 도면 정렬과 삭제는 편집 도구에서 선택할 수 있습니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.5.6/gongsa-note-supply-setup.exe",
+  "sha256": "ae663298a459758f5f0ec38a258f8f85fed3c0cb989b8c66a0e2a41d66d2070c",
+  "size": 64458592,
   "signing_key": "supply-01",
-  "signature": "gReXxUo6IkFp48xHq9FmdBtdsWxuR0AilDvHj2+HMbVH0+OUZ7L+rkJ3GcZBMq7YYm1S2lDoRfpnz3bdRXNdDA=="
+  "signature": "B2twpvQTCSiRzffwC5UPCYwvLWlna7chVVC6qquggu0sqNZh643g3ucvXXVowzX6fxMNgKZq0Z9bwZaNYVSSDg=="
 }
