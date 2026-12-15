@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.5.11",
-  "notice": "연동판의 실행 파일, 프로그램 창, 설치 파일에 기존 신규급수 생성기와 같은 아이콘을 적용했습니다. 사용 방법과 수량 계산은 그대로입니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.5.11/gongsa-note-supply-setup.exe",
-  "sha256": "64b2fb408f667256bcb15786eaa35dec62a9c4c5d684e81250e8411c4dfafa16",
-  "size": 64635194,
+  "latest_version": "0.6.0",
+  "notice": "이제 실행용 EXE 하나로 신규급수 연동판을 사용할 수 있습니다. 기존 작업 자료와 PC 승인 정보는 유지됩니다. 업데이트 후 새 버전의 _internal 폴더를 만들지 않습니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.0/gongsa-note-supply-setup.exe",
+  "sha256": "80cae22da07ec857fe8a9a472b043a1f9f8d87880919ba299f3a4e788f8b1dd1",
+  "size": 63806169,
   "signing_key": "supply-01",
-  "signature": "j5/FHTERBeBudRUeR9IXP4Nt1OuGXmWV/kM4cPJ0Kg9nMx0NazZgT++F7BW8qxbDOJhgmqnUL8skbjfS83WrDA=="
+  "signature": "JCTuchnqjpBBiU/udJJ0uxWm92+OMI/fKnyAEg8ufle5AO2aI/O8HlFwntcWhutKW+gx1umFnYppYTFQGRidCA=="
 }
