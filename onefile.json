@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.6.5",
-  "notice": "신규급수 연동판 전용 공사 파일(.gssupply)을 도입했습니다. 파일을 더블클릭하면 내역서가 열리고 Ctrl+S로 현재 파일을 저장합니다. 이전 .gongsalink와 .gongsa, EST 파일은 처음 저장할 때 원본을 보존하고 새 파일을 만듭니다. 일반 공사노트와 긴급보수의 파일 연결은 유지됩니다. 관리자 대화에서 이 PC의 대화 기록을 지울 수 있습니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.5-onefile/gongsa-note-supply.exe",
-  "sha256": "f209fcbb10cd4e900a3877b7bf047bce9f495b9b225dce48f35302e9007b9479",
-  "size": 64709282,
+  "latest_version": "0.6.6",
+  "notice": "계량기 교체 후 수수료 확인과 호환 구경의 원인자부담금 계산을 보완했습니다. 엑셀 인쇄 시 원가계산서 총액과 내역서 열이 다음 장으로 넘어가는 문제를 수정했습니다. 수량산출서 인쇄, 도면 실행 취소, 잘못된 치수 입력 검사, 공사 파일 저장·열기와 업데이트 다운로드를 개선했습니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.6-onefile/gongsa-note-supply.exe",
+  "sha256": "9016febf8e0cd4e8c714b21f254bc09cdbd04a5e4f6928a16eccd3df7e27f149",
+  "size": 64714330,
   "signing_key": "supply-01",
-  "signature": "bwjawJvFN0Xaxaa+in4zHRIQfLEnON1lca1bN/vx5gYv5jab3Gm/rBGu0yuJXvSRgKgmOR84iFoj6bj8LYMtCg=="
+  "signature": "JM8bLBhM7onikeQFjrRMnB2vs2JcQlxguETDkX47iMmGwQeBpT7MYGudPdXn9mW3bbqW0bUms9amlywWpS7ZAg=="
 }
