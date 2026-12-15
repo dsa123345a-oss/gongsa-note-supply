@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.6.0",
-  "notice": "이제 실행용 EXE 하나로 신규급수 연동판을 사용할 수 있습니다. 기존 작업 자료와 PC 승인 정보는 유지됩니다. 업데이트 후 새 버전의 _internal 폴더를 만들지 않습니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.0-onefile/gongsa-note-supply.exe",
-  "sha256": "0066f49d90015bd9aa0cc26a150cf0df4373113511cd8ee4164ad93e42b105b0",
-  "size": 63731395,
+  "latest_version": "0.6.1",
+  "notice": "관리자 대화에 팝업과 알림음을 추가했습니다. 기존 신규급수 자재 설정과 저장 위치를 한 번 가져옵니다. 자재대 옆 즐겨찾기에서 자재·배관공·부대공을 저장하고 다시 쓸 수 있습니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.1-onefile/gongsa-note-supply.exe",
+  "sha256": "46e62dc9571784fe5ffc4cc861b864b3465f848b949537d9093df442676bf5a7",
+  "size": 64700840,
   "signing_key": "supply-01",
-  "signature": "Mf68WtgqSVAMaSK3mnim7Tm5jlgXW7rhvcmBAV3a3dRf0BTqO3UmJ9DTMOdZbCJEi8ubNlb03dnWQrTA9dzaDw=="
+  "signature": "qWeELpryp60tFl9oVNoH2ktp+4POx1GlR2T5Lg3QEPD7GxUXQBvYbYvxSM21w19hAb4uibqwzmg9jDUWI6L7Cw=="
 }
