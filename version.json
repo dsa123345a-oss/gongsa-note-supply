@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.5.10",
-  "notice": "공사 교체 되돌리기와 단가 복원 후 저장 위치를 다시 선택합니다. 수량 교체 시 출력 체크를 초기화하고 PDF 저장 전에 수량 차이를 알려 줍니다. 부대공 입력, 관 길이 합산·삭제, 대용량 파일 저장 및 폐기물상차 장비 단위를 수정했습니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.5.10/gongsa-note-supply-setup.exe",
-  "sha256": "c348c68a1eceb827416c211f5b333095a8c6f6e2e0202d1ffa608228cb31e285",
-  "size": 64474178,
+  "latest_version": "0.5.11",
+  "notice": "연동판의 실행 파일, 프로그램 창, 설치 파일에 기존 신규급수 생성기와 같은 아이콘을 적용했습니다. 사용 방법과 수량 계산은 그대로입니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.5.11/gongsa-note-supply-setup.exe",
+  "sha256": "64b2fb408f667256bcb15786eaa35dec62a9c4c5d684e81250e8411c4dfafa16",
+  "size": 64635194,
   "signing_key": "supply-01",
-  "signature": "LR00l+ArluWuLhwCu0hjQYMByvFLqKrGqAfm1RqifD6segEOR9CFnE+27egKzvBelyhMyiup9jSyfvTHJ2aGBg=="
+  "signature": "j5/FHTERBeBudRUeR9IXP4Nt1OuGXmWV/kM4cPJ0Kg9nMx0NazZgT++F7BW8qxbDOJhgmqnUL8skbjfS83WrDA=="
 }
