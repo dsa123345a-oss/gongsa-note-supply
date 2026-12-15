@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.5.7",
-  "notice": "관로도에서 자주 쓰는 기호 7종을 맨 위에 모으고 밸브소켓+계량기,보호통 기호를 적용했습니다. 가운데 정렬, 선택 삭제, 전체 지우기를 도면 상단에 배치했습니다. 수량산출서 오른쪽 위에서 라이트와 다크를 선택할 수 있습니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.5.7/gongsa-note-supply-setup.exe",
-  "sha256": "37acb79f6c8106bd0110402cb24f9faa494ac60fcbca57a2700fac7b0480820f",
-  "size": 64458581,
+  "latest_version": "0.5.8",
+  "notice": "관로도 상단 오른쪽 버튼 묶음에서 가운데 정렬을 되살리기 바로 왼쪽으로 옮겼습니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.5.8/gongsa-note-supply-setup.exe",
+  "sha256": "ca48dfbe9bd95e1ce77823b549b38f6825e3657c780cfc358a7a541782112fdb",
+  "size": 64458577,
   "signing_key": "supply-01",
-  "signature": "0AFeWvZWgBzd5o/TxE3sIUO9q/CybFsOI72mbgE1FMDxdPl/bRUOW1JUX3+snIeaULZWzCfMP9TvDzOQao6hAw=="
+  "signature": "uHizkMDudH2Z508zARiit1qXwDGpBdoxOhWGaxafN43mbUDVwzTVo0N2kYiQcPO0djhxqSCTZMJ3xfK5fWxwAQ=="
 }
