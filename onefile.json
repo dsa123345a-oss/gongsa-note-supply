@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.6.1",
-  "notice": "관리자 대화에 팝업과 알림음을 추가했습니다. 기존 신규급수 자재 설정과 저장 위치를 한 번 가져옵니다. 자재대 옆 즐겨찾기에서 자재·배관공·부대공을 저장하고 다시 쓸 수 있습니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.1-onefile/gongsa-note-supply.exe",
-  "sha256": "46e62dc9571784fe5ffc4cc861b864b3465f848b949537d9093df442676bf5a7",
-  "size": 64700840,
+  "latest_version": "0.6.2",
+  "notice": "새 작업은 .gongsalink로 저장되어 신규급수 연동판에서 열립니다. 수수료 3종의 누락을 확인하고, 수수료 추가 시 도급액 자리맞춤을 유지합니다. 관로도와 하단 표를 엑셀과 설계서 PDF에서 한 장으로 맞춥니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.2-onefile/gongsa-note-supply.exe",
+  "sha256": "83cbeb7e677009edff8d6eaa893f8f17fcfc425521464413f188302d6c07fe10",
+  "size": 64704319,
   "signing_key": "supply-01",
-  "signature": "qWeELpryp60tFl9oVNoH2ktp+4POx1GlR2T5Lg3QEPD7GxUXQBvYbYvxSM21w19hAb4uibqwzmg9jDUWI6L7Cw=="
+  "signature": "aCsalP4oLTGL5WBgtSyPhkTp7mcFjhizxDar9H4hKfx8et2PAIPEwtl9uFSjYgWfoJlwLBGU8qccmfJk5aacAw=="
 }
