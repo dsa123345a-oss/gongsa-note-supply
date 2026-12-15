@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.5.8",
-  "notice": "관로도 상단 오른쪽 버튼 묶음에서 가운데 정렬을 되살리기 바로 왼쪽으로 옮겼습니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.5.8/gongsa-note-supply-setup.exe",
-  "sha256": "ca48dfbe9bd95e1ce77823b549b38f6825e3657c780cfc358a7a541782112fdb",
-  "size": 64458577,
+  "latest_version": "0.5.9",
+  "notice": "도면과 자재대·배관공의 수량 연동을 수정했습니다. 새들분기와 계량기 세트의 구경, 관 길이 변경과 삭제, STS소켓 및 배관공 수량 보정을 개선하고 연장 비교에 주름마디관을 포함했습니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.5.9/gongsa-note-supply-setup.exe",
+  "sha256": "4c51d3df946547655ebbd876eabbc8577f6968305936d0013bb70db964d6ff46",
+  "size": 64462570,
   "signing_key": "supply-01",
-  "signature": "uHizkMDudH2Z508zARiit1qXwDGpBdoxOhWGaxafN43mbUDVwzTVo0N2kYiQcPO0djhxqSCTZMJ3xfK5fWxwAQ=="
+  "signature": "ueza3KR6zl3IA6+dsV9Vy7JTeXIVTXTmzzXKSByXA5HfPkzf/eS0Np/mLMQsh9YbnKaUDIoH/GT3CK0LaFZmDQ=="
 }
