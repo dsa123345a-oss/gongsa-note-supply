@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.6.8",
-  "notice": "관로 자재 등록 시 토공 총연장과 남은 거리를 표시합니다. 단가 연결 결과를 간소화하고, 엑셀 13번 비목을 한 줄로 인쇄합니다. 설계서 일괄·개별 저장과 전체 공사 폴더 저장을 추가했습니다. 업체용 엑셀은 설계 도급예정액 200만 원 미만 100%, 이상 95%를 적용합니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.8-onefile/gongsa-note-supply.exe",
-  "sha256": "710e13118c4c2d15a41fb8a229602f80f32d2f518fa3b331d421b1a4394742f7",
-  "size": 64763032,
+  "latest_version": "0.6.9",
+  "notice": "엑셀 내보내기·설계서 일괄 저장·전체 공사 폴더 저장 버튼을 가로로 배치했습니다. 한글 양식을 이 PC에 등록하면 설계·승인 및 납입통지·착공·준공 4개 폴더에 서류 9개를 저장합니다. 업체 정보는 이 PC에 저장할 수 있습니다. 자동 업데이트 시 바탕화면 아이콘 위치를 유지합니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.9-onefile/gongsa-note-supply.exe",
+  "sha256": "06616c39311fd37b216a78532d6eff519469c5756e8a4e7a2658d16c51f48972",
+  "size": 65003493,
   "signing_key": "supply-01",
-  "signature": "ine7OVX22vZlQ59LxjOwHsd7OG6pqecu62wmA6TcYey5EXlVQKU6H3yhQ16mwuh2bNBD1EuJtQ5edUcaKOHoAQ=="
+  "signature": "rl4YvViIMsHd3Aznhv/UgIpxCTJR1sba4jYTAnS0rcNpHG08QbW8A/KbogI+h5ddhTuUqT3TTQ4bErHcy3DfAw=="
 }
