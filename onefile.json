@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.6.15",
-  "notice": "전체 공사 폴더에 설계갑지 엑셀과 설계설명서 워드를 추가했습니다. 한글 서류에 설계 연도를 입력하고 저장 후 월·일을 채울 항목을 안내합니다. 내역서 규격과 수수료를 한 줄로 표시합니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.15-onefile/gongsa-note-supply.exe",
-  "sha256": "3ba4b90918d7c8c2c30a965dbab02cc4d6ff7157c5856ddd6fc4f0eb59e99595",
-  "size": 65079210,
+  "latest_version": "0.6.16",
+  "notice": "설계갑지 엑셀을 기존 결재란과 테두리 양식에 맞춰 가로 A4 한 장으로 정리했습니다. 설계설명서는 개별 저장과 두 가지 폴더 저장 모두 한글에서 편집할 수 있는 HWPX로 저장합니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.16-onefile/gongsa-note-supply.exe",
+  "sha256": "29eefa9f6047cced78d416f838ec58e7452d21103a563ca5ece45419761d2980",
+  "size": 65082202,
   "signing_key": "supply-01",
-  "signature": "vQKnKiOGcKgSCmEUs3/lfZUl2zFWCWDVtdkxhHoGQWwLuaMZVhwydbjgktuwt4ld34tc9GJMZFVSm2LKGfD9CQ=="
+  "signature": "zLguu5iWcPLcY33G3t3TxpcRn6Ird5nSd0VGWMt4sPdpwCa1JaDHiNztew9cqPh1pmQERMI3OFJmoYV9YTA/Ag=="
 }
