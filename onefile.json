@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.6.10",
-  "notice": "전체 공사 폴더 저장 시 빈 한글 양식 5개를 기본 제공합니다. 승인된 신규급수 연동판 PC는 시공업체 목록을 처음 한 번 자동으로 가져옵니다. 업체 추가·수정·삭제와 엑셀 표 붙여넣기를 지원합니다. 직접 변경한 내용은 해당 PC에만 저장됩니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.10-onefile/gongsa-note-supply.exe",
-  "sha256": "64c71c5c2db2191c15decc6f65c80b8c7abf266d25bedb7b3463067ea5ff4586",
-  "size": 65050266,
+  "latest_version": "0.6.11",
+  "notice": "기본 시공업체 18곳 중 15곳의 정식 명칭에 (주) 표기를 반영했습니다. 기존 PC는 승인 후 명칭만 한 번 갱신합니다. 업체별 대표자·주소·은행·계좌번호 수정 내역과 삭제 상태를 유지합니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.11-onefile/gongsa-note-supply.exe",
+  "sha256": "d1084cffbdef87d4e062c4d54ab48f474cce0ee1bc4380dee1d0953d684df8b5",
+  "size": 65050587,
   "signing_key": "supply-01",
-  "signature": "CQJWx0eHmUah5M+dVdHlBDwGysgm2/zKn9EdGcYyJ+fwqvMoYELFNLFIRsQ4ub/PJ8F7CqUfEIn0zYkgxK0dBQ=="
+  "signature": "WJ9P3CGwemb1eI+oj8NeX0jtehpibUhl2G6/8Ch+oNcee9J6hfnb1d2e1Do8Tvm9meMywlSJBJGKfLkKwUeMAA=="
 }
