@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.6.25",
-  "notice": "시공업체 선택과 업체 추가를 분리하고, 새 업체를 저장하면 바로 선택되도록 했습니다. 단가 자동 연결 확인 문구를 강조하고 튜토리얼과 여러 업체 일괄 추가를 제거했습니다. 저장 시 확인창 없이 업무 관리실의 전송 설정을 따릅니다. 전체 공사 폴더 전송 시 신청인 정보와 업체 주소·계좌가 포함됩니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.25-onefile/gongsa-note-supply.exe",
-  "sha256": "d31db13423fc7bd6f16cb6b2df23c83ee8d37390cc44816211ea95b2329be14c",
-  "size": 65106464,
+  "latest_version": "0.6.26",
+  "notice": "설계갑지와 설계설명서에 수량산출서에서 입력한 계량기 구경을 표시합니다. 여러 구경을 설치하면 계량기와 보호함 수량을 묶어 표시해 긴 문구로 저장이 막히던 문제를 수정했습니다. 단가와 수수료 계산 방식은 유지됩니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.26-onefile/gongsa-note-supply.exe",
+  "sha256": "c5da0e7e1953a64b4ae77ff505ecc8a29ffb00a7b258f06ba108185851ab805f",
+  "size": 65104903,
   "signing_key": "supply-01",
-  "signature": "1lEkvba1wupip9eOLj+1CBibMES/5Q3H7FK+IsUuMr+p02ahmLuFQkbqm5SKNQu0wh6ruNnuIlA7X7/1FGCiAQ=="
+  "signature": "07V5ejcN8kpEXkAYIjIgaH+QB0OXA3/A7WPj7QWWswGiZIY1jmKRX7/w+dz7PeVBMmRYsOD+bZygwac2gfmMCA=="
 }
