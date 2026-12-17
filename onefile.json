@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.6.9",
-  "notice": "엑셀 내보내기·설계서 일괄 저장·전체 공사 폴더 저장 버튼을 가로로 배치했습니다. 한글 양식을 이 PC에 등록하면 설계·승인 및 납입통지·착공·준공 4개 폴더에 서류 9개를 저장합니다. 업체 정보는 이 PC에 저장할 수 있습니다. 자동 업데이트 시 바탕화면 아이콘 위치를 유지합니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.9-onefile/gongsa-note-supply.exe",
-  "sha256": "06616c39311fd37b216a78532d6eff519469c5756e8a4e7a2658d16c51f48972",
-  "size": 65003493,
+  "latest_version": "0.6.10",
+  "notice": "전체 공사 폴더 저장 시 빈 한글 양식 5개를 기본 제공합니다. 승인된 신규급수 연동판 PC는 시공업체 목록을 처음 한 번 자동으로 가져옵니다. 업체 추가·수정·삭제와 엑셀 표 붙여넣기를 지원합니다. 직접 변경한 내용은 해당 PC에만 저장됩니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.10-onefile/gongsa-note-supply.exe",
+  "sha256": "64c71c5c2db2191c15decc6f65c80b8c7abf266d25bedb7b3463067ea5ff4586",
+  "size": 65050266,
   "signing_key": "supply-01",
-  "signature": "rl4YvViIMsHd3Aznhv/UgIpxCTJR1sba4jYTAnS0rcNpHG08QbW8A/KbogI+h5ddhTuUqT3TTQ4bErHcy3DfAw=="
+  "signature": "CQJWx0eHmUah5M+dVdHlBDwGysgm2/zKn9EdGcYyJ+fwqvMoYELFNLFIRsQ4ub/PJ8F7CqUfEIn0zYkgxK0dBQ=="
 }
