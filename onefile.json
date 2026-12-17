@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.6.23",
-  "notice": "직접 내보낸 엑셀과 착공 폴더의 업체용 엑셀이 115%로 열립니다. 인쇄 배율과 설계갑지·수량산출서 설정은 유지됩니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.23-onefile/gongsa-note-supply.exe",
-  "sha256": "134f6ee86b418ad37c527f7266d89048d2f0994d8ee2b981ae0cb160d0c5e0ea",
-  "size": 65097921,
+  "latest_version": "0.6.24",
+  "notice": "전체 공사 폴더 저장 후 탐색기가 열립니다. 업체용 낙찰률을 바꾸면 금액을 바로 확인할 수 있습니다. 할증 전체 켜기·끄기를 한 버튼으로 합치고, 8단계 튜토리얼과 공통 양식 5종 변경·복원 기능을 추가했습니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.24-onefile/gongsa-note-supply.exe",
+  "sha256": "9d8b3770c3662bca80d19d235e6cda8b96f88def957a044c71c33caa08fef12d",
+  "size": 65108920,
   "signing_key": "supply-01",
-  "signature": "UKik4+hQWYiJyUhbw1cD4lQIHfYditEszi461oyku17YzN9K0+ai/9eixI/lUe7qjq0vvJUxi139BFKVNmQMAQ=="
+  "signature": "33sQ3uNhMk0dYVt5zez3QzjugvdztipJL0+p3RnoLAATdNac9nGMsjNy5sJ/2MxVDo9DbVUeYEeRc/1S2nSTBA=="
 }
