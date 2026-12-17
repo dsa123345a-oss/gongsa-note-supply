@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.6.17",
-  "notice": "설계갑지 엑셀의 좌우 여백을 같게 맞춰 가로 A4 용지 가운데에 인쇄합니다. 기존 본문 크기와 위아래 여백은 유지했습니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.17-onefile/gongsa-note-supply.exe",
-  "sha256": "de3ef5015c1bb350da1f83c0dbdcc94cfb0943e33e7376d20ba4d569b88c7dcd",
-  "size": 65082141,
+  "latest_version": "0.6.18",
+  "notice": "수량산출서의 공사명·위치·품명·규격·단위 및 계량기 수량을 저장 전에 대조합니다. 검토용 갑지 표시와 신청인 이름, 미리보기 중 개별 저장 버튼을 개선했습니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.18-onefile/gongsa-note-supply.exe",
+  "sha256": "5285be0e669018bb8b6749034c81f8139a96b8f354c2e587bfb652891623ca3b",
+  "size": 65085033,
   "signing_key": "supply-01",
-  "signature": "S+gLeaj2iNENH89AZ8rNgxMnFMaMcdYeVek2pfLIuPWvNoOjDyt+cNMlTH7W1dAqst3c75kjqGjDSrnkJc+sCw=="
+  "signature": "ohcLA7ldBILr0wMVNKW76M+NLeBJsLKFkIZt4JqGqFBKKDtRjlpr8KklGz2OjpUH/2bVj1QKeLZSgX7gpm0WAg=="
 }
