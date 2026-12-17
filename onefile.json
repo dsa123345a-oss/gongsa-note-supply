@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.6.11",
-  "notice": "기본 시공업체 18곳 중 15곳의 정식 명칭에 (주) 표기를 반영했습니다. 기존 PC는 승인 후 명칭만 한 번 갱신합니다. 업체별 대표자·주소·은행·계좌번호 수정 내역과 삭제 상태를 유지합니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.11-onefile/gongsa-note-supply.exe",
-  "sha256": "d1084cffbdef87d4e062c4d54ab48f474cce0ee1bc4380dee1d0953d684df8b5",
-  "size": 65050587,
+  "latest_version": "0.6.12",
+  "notice": "전체 공사 폴더 저장 시 생성되는 울진군 통합 서약서 7번 ④의 중대재해 보고 기관을 울진군으로 정정했습니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.12-onefile/gongsa-note-supply.exe",
+  "sha256": "84333847cee2e16b8d14a40b5770b14244108d8ab7c9ad4007ec3eb5bf7cb6a0",
+  "size": 65051960,
   "signing_key": "supply-01",
-  "signature": "WJ9P3CGwemb1eI+oj8NeX0jtehpibUhl2G6/8Ch+oNcee9J6hfnb1d2e1Do8Tvm9meMywlSJBJGKfLkKwUeMAA=="
+  "signature": "cmy2Vi1PGXfvse7QEdJV+dUwRnnrDz2lkbffZiaSvqzQSNXuCxTBXvnwPa/t0qeMLKyXspkeZRUmi9O57/ZzCA=="
 }
