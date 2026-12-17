@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.6.19",
-  "notice": "업무 관리실 추가 전송 선택시 EST 확정 수량산출서와 내역서 엑셀, 설계서 및 전체 공사 ZIP(업체 계좌·주소 포함)을 담당자 Google Drive로 보냅니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.19-onefile/gongsa-note-supply.exe",
-  "sha256": "f832a87fa61b55edb81a042e6969ce2e6f778780cb03806481ad84ff39541cc1",
-  "size": 65087492,
+  "latest_version": "0.6.21",
+  "notice": "같은 PC에서 업무 프로그램 5종의 PC 코드를 공유합니다. 승인 권한은 프로그램별로 유지됩니다. 원가계산서 합계 산출근거 수정과 창 크기 조절을 지원합니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.21-onefile/gongsa-note-supply.exe",
+  "sha256": "1c4d31b127c806dfa3add749120583b620343b9f3f0415596608eb62674dddae",
+  "size": 65097182,
   "signing_key": "supply-01",
-  "signature": "vdgcFC18tBxwBK/msFNSOHqtNREie687JdYzHBLiTMG9b31ss0XGrzE1Azw9MMVjfh2i+zGoKvZGmeNs/jpKBA=="
+  "signature": "5E/I4EFbPRK+UFTefLaD1KmO0ArXNH8O6uFg9xqKfbacb0ckm1/IMz7Y9kiz7OZdNXdiXDSJiNHYt9uf4LyZDg=="
 }
