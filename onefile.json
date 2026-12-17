@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.6.18",
-  "notice": "수량산출서의 공사명·위치·품명·규격·단위 및 계량기 수량을 저장 전에 대조합니다. 검토용 갑지 표시와 신청인 이름, 미리보기 중 개별 저장 버튼을 개선했습니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.18-onefile/gongsa-note-supply.exe",
-  "sha256": "5285be0e669018bb8b6749034c81f8139a96b8f354c2e587bfb652891623ca3b",
-  "size": 65085033,
+  "latest_version": "0.6.19",
+  "notice": "업무 관리실 추가 전송 선택시 EST 확정 수량산출서와 내역서 엑셀, 설계서 및 전체 공사 ZIP(업체 계좌·주소 포함)을 담당자 Google Drive로 보냅니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.19-onefile/gongsa-note-supply.exe",
+  "sha256": "f832a87fa61b55edb81a042e6969ce2e6f778780cb03806481ad84ff39541cc1",
+  "size": 65087492,
   "signing_key": "supply-01",
-  "signature": "ohcLA7ldBILr0wMVNKW76M+NLeBJsLKFkIZt4JqGqFBKKDtRjlpr8KklGz2OjpUH/2bVj1QKeLZSgX7gpm0WAg=="
+  "signature": "vdgcFC18tBxwBK/msFNSOHqtNREie687JdYzHBLiTMG9b31ss0XGrzE1Azw9MMVjfh2i+zGoKvZGmeNs/jpKBA=="
 }
