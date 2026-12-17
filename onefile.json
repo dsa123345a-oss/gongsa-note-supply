@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-supply",
-  "latest_version": "0.6.14",
-  "notice": "전체 공사 폴더 저장 시 한글 서류 생성 오류를 수정했습니다. 공사명은 현장명과 신청인만 입력하면 됩니다. 승인된 PC에서 기본 업체의 빈 주소를 보완하며, 서류를 생성하고 저장할 때 작업 중임을 표시합니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.14-onefile/gongsa-note-supply.exe",
-  "sha256": "d25366ce886970314e85a3f0ad656907e37df2a5640d09fb46f53f7e854e0c39",
-  "size": 65077448,
+  "latest_version": "0.6.15",
+  "notice": "전체 공사 폴더에 설계갑지 엑셀과 설계설명서 워드를 추가했습니다. 한글 서류에 설계 연도를 입력하고 저장 후 월·일을 채울 항목을 안내합니다. 내역서 규격과 수수료를 한 줄로 표시합니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-supply/releases/download/v0.6.15-onefile/gongsa-note-supply.exe",
+  "sha256": "3ba4b90918d7c8c2c30a965dbab02cc4d6ff7157c5856ddd6fc4f0eb59e99595",
+  "size": 65079210,
   "signing_key": "supply-01",
-  "signature": "5FvimEiPDB4NvBW9HrpaXaMn+sOjyuEmhYGbFJe7xLakol7/BxXs9RzlS3ZgIoIRBFpOD8mK3E0m6h5PIFebBA=="
+  "signature": "vQKnKiOGcKgSCmEUs3/lfZUl2zFWCWDVtdkxhHoGQWwLuaMZVhwydbjgktuwt4ld34tc9GJMZFVSm2LKGfD9CQ=="
 }
